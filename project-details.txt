@@ -1,0 +1,6 @@
+Software Project Management Practical
+
+Project Name: tour-mate-nepal
+Student: Sangam Limbu
+Topic: Configuration Management
+Tool: Git and GitHub
